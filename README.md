@@ -40,6 +40,7 @@ Monthly hospital activity
 
 Monthly financial performance
 
+![Hospital Executive Overview](dashboards/01_executive_overview.png)
 
 
 2. Department Performance
@@ -60,6 +61,7 @@ Patient charges and collections
 
 Department collection rates
 
+![Department_Performance](dashboards/02_department_performance.png)
 
 
 3. Clinical Quality & Patient Safety
@@ -86,7 +88,7 @@ Incident-affected stay rate by department
 
 Preventable incidents by department
 
-
+![Clinical_Quality_Patient_safety](dashboards/03_clinical_quality_safety.png)
 
 SQL Analysis
 
